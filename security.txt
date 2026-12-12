@@ -1,6 +1,0 @@
-Contact: mailto:worldcybereyes@gmail.com
-Contact: https://www.linkedin.com/in/rushikesh-kulkarni-sec
-Expires: 2027-12-31T23:59:59.000Z
-Preferred-Languages: en
-Canonical: https://worldcybereyes-blip.github.io/.well-known/security.txt
-Policy: https://github.com/worldcybereyes-blip/worldcybereyes-blip.github.io#security-policy
